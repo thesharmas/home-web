@@ -6851,7 +6851,197 @@
     }
    ],
    "generated_at": "2026-11-15T16:02:06Z"
+  },
+  {
+   "week_start": "2026-11-15",
+   "week_end": "2026-11-22",
+   "title": "Week ending Nov 22, 2026",
+   "overview": "Your reading this week orbited a single question: is the AI-and-capex boom cracking, and who actually bears the cost if it does? You started with a Financial Times piece on a 170-year LLM-built index of financial-press panic, which argues that journalistic crash-warnings are mostly noise except at the extreme tail — and that tail is currently lighting up around the AI boom the same way it did before 2000 and 2007. From there you moved into a concrete data point for that same anxiety: SoftBank eating a $3.7 billion write-off to exit roughly 4GW of gas-turbine reservations tied to AI data centers, even as GE Vernova's stock absorbs a 35% hit. The piece complicates the simple 'AI capex bubble is popping' read, though, by noting the secondary turbine market is still tight and prices elevated — this looks more like one overextended buyer correcting than a sector-wide retreat.\n\nThe third piece, on US cheese and whey exports, seems unrelated at first glance but rhymes with the other two at a structural level: it's a case study in how unglamorous capacity (dairy herds, $8bn in whey plants) and a competitor's self-imposed constraints (EU/New Zealand environmental herd reductions) can flip global manufacturing dominance, echoing the China EV/solar playbook but running in America's favor this time. Read together, the week is really about reading signals correctly under uncertainty: distinguishing extreme-tail alarm from background noise, distinguishing one firm's bad bet from a systemic turn, and noticing that dominance narratives (China wins manufacturing) can quietly reverse in boring sectors while everyone's attention is on AI.",
+   "themes": [
+    {
+     "name": "Measuring bubble risk from media panic",
+     "description": "A new academic method turns 170 years of financial journalism into a quantitative anxiety index, and its extreme-tail readings — not its average chatter — are what correctly flagged 2000 and 2007. The same tail is now lit up for the AI boom.",
+     "items": [
+      {
+       "title": "When's the crash? Ask a journalist",
+       "url": "https://www.ft.com/content/fe1766dc-b899-4e34-b68e-a99df8d660f1"
+      }
+     ]
+    },
+    {
+     "name": "Cracks (or not) in the AI infrastructure buildout",
+     "description": "SoftBank's $3.7B walk-away from gas turbine reservations is a real data point of AI capex discipline breaking down at the margin, but the still-tight secondary turbine market argues this is an isolated overcommitment rather than a broad reversal.",
+     "items": [
+      {
+       "title": "SoftBank Just Paid $3.7 Billion to Walk Away From an Estimated 4GW of Gas Turbines",
+       "url": "https://powersignal.substack.com/p/softbank-just-paid-37-billion-to"
+      }
+     ]
+    },
+    {
+     "name": "Manufacturing dominance can flip in unglamorous sectors",
+     "description": "US cheese and whey exports are surging as dairy herds hit a 30-year high while European and New Zealand competitors shrink herds under environmental regulation — a commodity-sector echo of the China EV/solar dominance story, but running the other direction.",
+     "items": [
+      {
+       "title": "Whey too much cheese",
+       "url": "https://www.ft.com/content/6b33cab8-69d4-48c3-9948-1d9777be9be8"
+      }
+     ]
+    }
+   ],
+   "lessons_learned": [
+    {
+     "lesson": "Media crash-warnings are mostly noise on average, but the FT/LBS-Cambridge index shows they become genuinely predictive once you filter to only the most extreme anxiety readings — the useful signal lives in the tail, not the mean.",
+     "sources": [
+      {
+       "title": "When's the crash? Ask a journalist",
+       "url": "https://www.ft.com/content/fe1766dc-b899-4e34-b68e-a99df8d660f1"
+      }
+     ]
+    },
+    {
+     "lesson": "The same extreme-anxiety index that correctly flagged the 2000 dotcom peak and 2007 financial crisis is currently elevated for the AI boom — worth tracking even though the authors themselves flag possible LLM look-ahead bias in the backtest.",
+     "sources": [
+      {
+       "title": "When's the crash? Ask a journalist",
+       "url": "https://www.ft.com/content/fe1766dc-b899-4e34-b68e-a99df8d660f1"
+      }
+     ]
+    },
+    {
+     "lesson": "SoftBank eating a $3.7B non-refundable write-off to cancel ~4GW of a 13+GW turbine position is a concrete, costly admission of overcommitment — a much stronger signal than any survey or sentiment index.",
+     "sources": [
+      {
+       "title": "SoftBank Just Paid $3.7 Billion to Walk Away From an Estimated 4GW of Gas Turbines",
+       "url": "https://powersignal.substack.com/p/softbank-just-paid-37-billion-to"
+      }
+     ]
+    },
+    {
+     "lesson": "Before generalizing one firm's write-off into a sector thesis, check the secondary market: turbine prices and availability staying tight after SoftBank's exit is the detail that separates 'isolated bad bet' from 'the AI capex wave is breaking.'",
+     "sources": [
+      {
+       "title": "SoftBank Just Paid $3.7 Billion to Walk Away From an Estimated 4GW of Gas Turbines",
+       "url": "https://powersignal.substack.com/p/softbank-just-paid-37-billion-to"
+      }
+     ]
+    },
+    {
+     "lesson": "Public equities can move faster than, and diverge from, underlying physical-asset fundamentals — GE Vernova's ~35% drawdown is pricing in broad AI-capex risk even while turbine scarcity in the real market says demand hasn't actually collapsed.",
+     "sources": [
+      {
+       "title": "SoftBank Just Paid $3.7 Billion to Walk Away From an Estimated 4GW of Gas Turbines",
+       "url": "https://powersignal.substack.com/p/softbank-just-paid-37-billion-to"
+      }
+     ]
+    },
+    {
+     "lesson": "Global manufacturing dominance can shift through a competitor's self-inflicted constraints rather than your own innovation: US cheese exports are winning partly because EU and New Zealand environmental rules are shrinking rival dairy herds, not just because US capacity grew.",
+     "sources": [
+      {
+       "title": "Whey too much cheese",
+       "url": "https://www.ft.com/content/6b33cab8-69d4-48c3-9948-1d9777be9be8"
+      }
+     ]
+    },
+    {
+     "lesson": "Look for the China EV/solar playbook (scale + capital investment outcompeting regulated incumbents) showing up in boring, low-attention sectors like dairy — $8bn in whey-processing capacity is a quiet but real structural bet, not a headline story.",
+     "sources": [
+      {
+       "title": "Whey too much cheese",
+       "url": "https://www.ft.com/content/6b33cab8-69d4-48c3-9948-1d9777be9be8"
+      }
+     ]
+    }
+   ],
+   "contrarian_insights": [
+    {
+     "insight": "The popular heuristic 'financial journalists cry wolf constantly, so ignore crash coverage' is itself the naive position — the FT/LBS-Cambridge study shows the over-warning is a feature, and dismissing media alarm wholesale would have meant missing the 2000 and 2007 tail signals.",
+     "source": {
+      "title": "When's the crash? Ask a journalist",
+      "url": "https://www.ft.com/content/fe1766dc-b899-4e34-b68e-a99df8d660f1"
+     }
+    },
+    {
+     "insight": "Against the emerging narrative that AI data-center capex is broadly cracking, the actual market evidence (tight secondary turbine supply, elevated prices) says SoftBank's $3.7B write-off is a singular overcommitment, not the start of a sector-wide pullback.",
+     "source": {
+      "title": "SoftBank Just Paid $3.7 Billion to Walk Away From an Estimated 4GW of Gas Turbines",
+      "url": "https://powersignal.substack.com/p/softbank-just-paid-37-billion-to"
+     }
+    },
+    {
+     "insight": "GE Vernova's ~35% stock decline may reflect the market overreacting to one buyer's exit rather than a correct repricing of turbine demand — the equity tape and the physical order book are telling different stories, and the tape could be wrong.",
+     "source": {
+      "title": "SoftBank Just Paid $3.7 Billion to Walk Away From an Estimated 4GW of Gas Turbines",
+      "url": "https://powersignal.substack.com/p/softbank-just-paid-37-billion-to"
+     }
+    },
+    {
+     "insight": "The consensus 'China wins manufacturing, America loses it' story (built on EVs and solar) isn't universal — in dairy and cheese, the same combination of scale and a rival's regulatory burden is currently flipping dominance toward the US instead.",
+     "source": {
+      "title": "Whey too much cheese",
+      "url": "https://www.ft.com/content/6b33cab8-69d4-48c3-9948-1d9777be9be8"
+     }
+    }
+   ],
+   "book_progress": null,
+   "stats": {
+    "item_count": 3,
+    "top_publications": [
+     {
+      "name": "Financial Times",
+      "count": 2
+     },
+     {
+      "name": "Power Signal (Substack)",
+      "count": 1
+     }
+    ],
+    "top_tags": [
+     {
+      "name": "investing",
+      "count": 3
+     },
+     {
+      "name": "technology",
+      "count": 2
+     },
+     {
+      "name": "ai agents",
+      "count": 1
+     },
+     {
+      "name": "fintech",
+      "count": 1
+     },
+     {
+      "name": "capital expenditure",
+      "count": 1
+     }
+    ]
+   },
+   "sources": [
+    {
+     "title": "When's the crash? Ask a journalist",
+     "publication": "Financial Times",
+     "date": "2026-11-18",
+     "url": "https://www.ft.com/content/fe1766dc-b899-4e34-b68e-a99df8d660f1"
+    },
+    {
+     "title": "SoftBank Just Paid $3.7 Billion to Walk Away From an Estimated 4GW of Gas Turbines",
+     "publication": "Power Signal (Substack)",
+     "date": "2026-11-18",
+     "url": "https://powersignal.substack.com/p/softbank-just-paid-37-billion-to"
+    },
+    {
+     "title": "Whey too much cheese",
+     "publication": "Financial Times",
+     "date": "2026-11-19",
+     "url": "https://www.ft.com/content/6b33cab8-69d4-48c3-9948-1d9777be9be8"
+    }
+   ],
+   "generated_at": "2026-11-22T16:02:14Z"
   }
  ],
- "updated_at": "2026-11-15T16:02:06Z"
+ "updated_at": "2026-11-22T16:02:14Z"
 }
