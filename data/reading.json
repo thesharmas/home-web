@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-11-19T17:00:11.480Z",
-  "count": 361,
+  "generated_at": "2026-11-30T20:00:13.187Z",
+  "count": 362,
   "entries": [
+    {
+      "id": "rl-20261130193131-80b7ad",
+      "date": "2026-11-30T19:31:31.578Z",
+      "publication": "Groundbreaker",
+      "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+      "author": null,
+      "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true",
+      "summary": "The piece argues that credit default swaps on the major AI infrastructure guarantors (Oracle, NVIDIA, Broadcom, Meta, CoreWeave) have blown out dramatically, implying market-implied credit ratings 4–7 notches below agency ratings—similar to where Wall Street broker-dealers stood in early 2007. Because AI data center campuses are valued on the credit of their lessees and guarantors, the swap widening translates directly into lower collateral values and equity wipeouts, with four CoreWeave campuses already worth less than their debt. The author contends the AI build is a double-B credit financed as single-A, creating a self-referential credit system whose repricing could trigger a capex crisis well before any major defaults occur.",
+      "tags": [
+        "investing",
+        "capital expenditure",
+        "technology",
+        "fintech"
+      ],
+      "source": "shared",
+      "partial": false
+    },
     {
       "id": "rl-20261119164412-8751cc",
       "date": "2026-11-19T16:44:12.307Z",
@@ -5784,11 +5801,11 @@
     "by_tag": [
       {
         "tag": "technology",
-        "count": 162
+        "count": 163
       },
       {
         "tag": "investing",
-        "count": 136
+        "count": 137
       },
       {
         "tag": "ai agents",
@@ -5796,7 +5813,7 @@
       },
       {
         "tag": "fintech",
-        "count": 79
+        "count": 80
       },
       {
         "tag": "tweet",
@@ -5808,7 +5825,7 @@
       },
       {
         "tag": "capital expenditure",
-        "count": 39
+        "count": 40
       },
       {
         "tag": "cloud",
@@ -5921,6 +5938,10 @@
         "count": 2
       },
       {
+        "publication": "Groundbreaker",
+        "count": 2
+      },
+      {
         "publication": "Hugging Face",
         "count": 2
       },
@@ -6026,10 +6047,6 @@
       },
       {
         "publication": "Goodfire",
-        "count": 1
-      },
-      {
-        "publication": "Groundbreaker",
         "count": 1
       },
       {
@@ -6308,7 +6325,7 @@
       },
       {
         "month": "2026-11",
-        "count": 23
+        "count": 24
       }
     ]
   }
