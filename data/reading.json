@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-11-30T20:00:13.187Z",
-  "count": 362,
+  "generated_at": "2026-12-04T15:00:01.279Z",
+  "count": 363,
   "entries": [
+    {
+      "id": "rl-20261204144613-371ed6",
+      "date": "2026-12-04T14:46:13.273Z",
+      "publication": "X (formerly Twitter)",
+      "title": "Haircut (@nodiligence) on X",
+      "author": "Haircut (@nodiligence)",
+      "url": "https://x.com/nodiligence/status/2128862900521763124",
+      "summary": "AMD and embedded LLM tested storing the KV cache for AI agent sessions on NVMe drives instead of a separate pool of DRAM. they used 64GB of DRAM as a buffer and throughput was within 1% at 48, 70 and 96 concurrent sessions.\n\nthe test was done on 16 AMD MI355X GPUs. they were stil",
+      "tags": [
+        "tweet"
+      ],
+      "source": "shared",
+      "partial": false
+    },
     {
       "id": "rl-20261130193131-80b7ad",
       "date": "2026-11-30T19:31:31.578Z",
@@ -5817,7 +5831,7 @@
       },
       {
         "tag": "tweet",
-        "count": 69
+        "count": 70
       },
       {
         "tag": "science",
@@ -5871,7 +5885,7 @@
     "by_publication": [
       {
         "publication": "X (formerly Twitter)",
-        "count": 64
+        "count": 65
       },
       {
         "publication": "Financial Times",
@@ -6326,6 +6340,10 @@
       {
         "month": "2026-11",
         "count": 24
+      },
+      {
+        "month": "2026-12",
+        "count": 1
       }
     ]
   }
