@@ -7041,7 +7041,195 @@
     }
    ],
    "generated_at": "2026-11-22T16:02:14Z"
+  },
+  {
+   "week_start": "2026-11-29",
+   "week_end": "2026-12-06",
+   "title": "Week ending Dec 6, 2026",
+   "overview": "Your reading this week was thin in volume but pointed in direction: two items, both circling the same question from opposite ends of the AI infrastructure stack. The first was a sobering financial piece from Groundbreaker arguing that credit default swaps on the companies backstopping the AI buildout — Oracle, NVIDIA, Broadcom, Meta, and CoreWeave — have widened to the point where the market is implicitly rating this debt four to seven notches below what the agencies say, echoing the broker-dealer spreads of early 2007. Because data center value is really a bet on the creditworthiness of whoever is leasing and guaranteeing it, that widening is already showing up as real collateral damage: four CoreWeave campuses are reportedly worth less than the debt against them.\n\nThe second item flipped to the engineering layer: a terse but dense tweet about an AMD/embedded-LLM experiment showing that KV cache for agent sessions can live on NVMe instead of a dedicated DRAM pool, with throughput within 1% of DRAM at realistic concurrency (48–96 sessions, 16 MI355X GPUs). On its face it's a narrow systems result, but read against the Groundbreaker piece it lands differently — it's a data point that the hardware layer is actively finding ways to do more with less memory and capex per session, right as the credit markets are pricing the current infra build as dangerously over-levered.\n\nTaken together, the two pieces form a small but sharp thread: the AI infrastructure trade is simultaneously financially stretched and technically deflationary. If efficiency gains like NVMe-backed KV cache keep compounding, the capex assumptions baked into today's lease valuations — the same assumptions the CDS market is already discounting — could be revised down twice over, once for credit risk and once for falling real unit costs.",
+   "themes": [
+    {
+     "name": "AI Infrastructure Credit Risk",
+     "description": "Market-based credit signals (CDS spreads) on the companies guaranteeing AI data center debt have widened to levels implying junk-grade risk, well below their official agency ratings, with real collateral damage already visible.",
+     "items": [
+      {
+       "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+       "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+      }
+     ]
+    },
+    {
+     "name": "Memory-Tier Efficiency at the Hardware Layer",
+     "description": "A concrete systems experiment shows AI serving infrastructure can shed a large chunk of its DRAM requirement by shifting KV cache to NVMe, with negligible throughput loss — a direct lever on the cost side of the AI infra equation.",
+     "items": [
+      {
+       "title": "Haircut (@nodiligence) on X",
+       "url": "https://x.com/nodiligence/status/2128862900521763124"
+      }
+     ]
+    },
+    {
+     "name": "The Capex-vs-Efficiency Tension",
+     "description": "Read together, the credit story and the hardware story point the same direction: today's data-center valuations assume a certain capex intensity per unit of AI compute, and that intensity is under pressure from both financial markets (credit risk) and engineering (efficiency gains) at the same time.",
+     "items": [
+      {
+       "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+       "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+      },
+      {
+       "title": "Haircut (@nodiligence) on X",
+       "url": "https://x.com/nodiligence/status/2128862900521763124"
+      }
+     ]
+    }
+   ],
+   "lessons_learned": [
+    {
+     "lesson": "CDS spreads on AI infra guarantors (Oracle, NVIDIA, Broadcom, Meta, CoreWeave) imply credit ratings 4-7 notches below agency ratings — the market is already pricing a correlated-default scenario the rating agencies haven't caught up to.",
+     "sources": [
+      {
+       "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+       "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+      }
+     ]
+    },
+    {
+     "lesson": "Data center asset value is structurally a derivative of tenant/guarantor credit, not the physical building or GPUs — when the guarantor's swap spread widens, collateral value falls even with zero change in physical demand.",
+     "sources": [
+      {
+       "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+       "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+      }
+     ]
+    },
+    {
+     "lesson": "Four CoreWeave campuses are already worth less than the debt against them — a concrete, pre-recession canary that leverage in the AI build can break before any top-line demand slowdown is visible.",
+     "sources": [
+      {
+       "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+       "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+      }
+     ]
+    },
+    {
+     "lesson": "The 2007 broker-dealer analogy is instructive specifically because agency ratings lagged market-implied credit risk for months before the write-downs hit — the lesson isn't 'AI will crash,' it's 'watch swap spreads, not ratings, for the early signal.'",
+     "sources": [
+      {
+       "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+       "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+      }
+     ]
+    },
+    {
+     "lesson": "NVMe-backed KV cache held throughput within 1% of a dedicated DRAM pool across 48-96 concurrent sessions on 16 MI355X GPUs — a large chunk of 'required' DRAM for AI serving may be a conservative default rather than a real floor.",
+     "sources": [
+      {
+       "title": "Haircut (@nodiligence) on X",
+       "url": "https://x.com/nodiligence/status/2128862900521763124"
+      }
+     ]
+    },
+    {
+     "lesson": "This kind of memory-tier substitution directly lowers the capex per concurrent session, which matters because it attacks the same cost assumptions underlying the lease valuations the credit markets are already stressing in the Groundbreaker piece.",
+     "sources": [
+      {
+       "title": "Haircut (@nodiligence) on X",
+       "url": "https://x.com/nodiligence/status/2128862900521763124"
+      },
+      {
+       "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+       "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+      }
+     ]
+    },
+    {
+     "lesson": "The test ran on AMD MI355X hardware, not NVIDIA — a reminder that efficiency innovation at the infra layer is happening across the competitive field, not just within the incumbent stack that most AI capex is currently flowing to.",
+     "sources": [
+      {
+       "title": "Haircut (@nodiligence) on X",
+       "url": "https://x.com/nodiligence/status/2128862900521763124"
+      }
+     ]
+    }
+   ],
+   "contrarian_insights": [
+    {
+     "insight": "Against the 'AI infra buildout is an unstoppable, self-funding growth story' consensus: credit markets are already discounting this debt to junk-adjacent levels, implying a going-concern risk the equity and press narrative hasn't priced in.",
+     "source": {
+      "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+      "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+     }
+    },
+    {
+     "insight": "Against trusting agency credit ratings as a reliable AI-infra risk signal: the 4-7 notch gap versus swap-implied ratings suggests the official ratings are stale or politically/structurally slow to reflect concentration risk among a handful of guarantors.",
+     "source": {
+      "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+      "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+     }
+    },
+    {
+     "insight": "Against the DRAM-scarcity narrative driving much AI infra capex and memory-chip investment theses: NVMe-backed KV cache getting within 1% of DRAM throughput at real concurrency suggests a meaningful slice of that 'must-have' DRAM demand is actually substitutable, not structural.",
+     "source": {
+      "title": "Haircut (@nodiligence) on X",
+      "url": "https://x.com/nodiligence/status/2128862900521763124"
+     }
+    },
+    {
+     "insight": "Against the idea that AI infra risk is purely a financial-engineering problem to be solved with better credit structuring: if hardware efficiency keeps compressing cost-per-session the way the NVMe result suggests, today's lease and collateral valuations could be overstated on fundamentals alone, independent of any credit event.",
+     "source": {
+      "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+      "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+     }
+    }
+   ],
+   "book_progress": null,
+   "stats": {
+    "item_count": 2,
+    "top_publications": [
+     {
+      "name": "Groundbreaker",
+      "count": 1
+     },
+     {
+      "name": "Twitter/X",
+      "count": 1
+     }
+    ],
+    "top_tags": [
+     {
+      "name": "investing",
+      "count": 1
+     },
+     {
+      "name": "capital expenditure",
+      "count": 1
+     },
+     {
+      "name": "technology",
+      "count": 1
+     },
+     {
+      "name": "fintech",
+      "count": 1
+     }
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mark to Swap: How the Market is Mispricing the AI Boom",
+     "publication": "Groundbreaker",
+     "date": "2026-11-30",
+     "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing?triedRedirect=true"
+    },
+    {
+     "title": "Haircut (@nodiligence) on X",
+     "publication": "X (formerly Twitter)",
+     "date": "2026-12-04",
+     "url": "https://x.com/nodiligence/status/2128862900521763124"
+    }
+   ],
+   "generated_at": "2026-12-06T16:01:28Z"
   }
  ],
- "updated_at": "2026-11-22T16:02:14Z"
+ "updated_at": "2026-12-06T16:01:28Z"
 }
