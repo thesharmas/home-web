@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-08T01:00:01.149Z",
-  "count": 364,
+  "generated_at": "2026-12-08T18:00:01.001Z",
+  "count": 367,
   "entries": [
+    {
+      "id": "rl-20261208172731-f26371",
+      "date": "2026-12-08T17:27:31.823Z",
+      "publication": "The American Prospect",
+      "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
+      "author": "Maureen Tkacik",
+      "url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+      "summary": "The article traces how Magnetar Capital, the hedge fund infamous for engineering synthetic CDOs that amplified the 2008 financial crisis, repeated a similar playbook in the AI era by financing CoreWeave through predatory GPU-backed loans and extractive financial structures. Using connections to Nvidia—including Jensen Huang's son-in-law Nico Caprez—Magnetar helped inflate a trillion-dollar data center build-out bubble backed by depreciating semiconductor collateral and junk debt. The piece argues that Magnetar is again positioned to profit when the bubble bursts, having already pocketed nearly $6 billion selling CoreWeave shares acquired for pennies.",
+      "tags": [
+        "ai agents",
+        "investing",
+        "fintech",
+        "technology"
+      ],
+      "source": "mac",
+      "partial": false
+    },
+    {
+      "id": "rl-20261208172339-6375b9",
+      "date": "2026-12-08T17:23:39.914Z",
+      "publication": "Financial Times",
+      "title": "The limits to Strategy's radical transparency",
+      "author": "Craig Coben",
+      "url": "https://www.ft.com/content/5ff0270f-81bd-4644-8771-d7b1c0417c61",
+      "summary": "The article argues that MicroStrategy (now Strategy) has pursued an aggressive transparency strategy while obscuring a fundamentally fragile business model. Its share price has fallen 88% from its 2024 peak as its bitcoin-buying flywheel stalled, its preferred stock instruments failed, and it now faces a $4.2bn cash shortfall. The author concludes that information overload masked an unsustainable capital structure dependent on perpetually rising bitcoin prices and investor appetite for a premium over NAV.",
+      "tags": [
+        "investing",
+        "fintech",
+        "technology",
+        "security"
+      ],
+      "source": "mac",
+      "partial": false
+    },
+    {
+      "id": "rl-20261208170621-a6064b",
+      "date": "2026-12-08T17:06:21.654Z",
+      "publication": null,
+      "title": "Just a moment...",
+      "author": null,
+      "url": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+      "summary": null,
+      "tags": [],
+      "source": "mac",
+      "partial": true
+    },
     {
       "id": "rl-20261208004530-ada339",
       "date": "2026-12-08T00:45:30.113Z",
@@ -5829,19 +5875,19 @@
     "by_tag": [
       {
         "tag": "technology",
-        "count": 163
+        "count": 165
       },
       {
         "tag": "investing",
-        "count": 137
+        "count": 139
       },
       {
         "tag": "ai agents",
-        "count": 100
+        "count": 101
       },
       {
         "tag": "fintech",
-        "count": 80
+        "count": 82
       },
       {
         "tag": "tweet",
@@ -5865,7 +5911,7 @@
       },
       {
         "tag": "security",
-        "count": 30
+        "count": 31
       },
       {
         "tag": "design",
@@ -5903,7 +5949,7 @@
       },
       {
         "publication": "Financial Times",
-        "count": 56
+        "count": 57
       },
       {
         "publication": "The Economist",
@@ -5911,7 +5957,7 @@
       },
       {
         "publication": "Unknown",
-        "count": 24
+        "count": 25
       },
       {
         "publication": "Bloomberg",
@@ -6234,6 +6280,10 @@
         "count": 1
       },
       {
+        "publication": "The American Prospect",
+        "count": 1
+      },
+      {
         "publication": "The Fence",
         "count": 1
       },
@@ -6357,7 +6407,7 @@
       },
       {
         "month": "2026-12",
-        "count": 2
+        "count": 5
       }
     ]
   }
