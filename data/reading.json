@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-08T18:00:01.001Z",
-  "count": 367,
+  "generated_at": "2026-12-10T17:00:00.828Z",
+  "count": 368,
   "entries": [
+    {
+      "id": "rl-20261210165539-eb5120",
+      "date": "2026-12-10T16:55:39.471Z",
+      "publication": "Back of Mind (Substack)",
+      "title": "The business uses of assholes",
+      "author": "Dan Davies",
+      "url": "https://backofmind.substack.com/p/the-business-uses-of-assholes",
+      "summary": "Dan Davies shares an anecdote about a risk committee at a bank full of overly agreeable people, where a blunt Canadian named Scott played a crucial role by calling out when meetings produced no real commitments. Drawing on research about team diversity from a Bocconi conference, Davies argues that having at least one confrontational personality on a team is valuable, and that the real problem isn't an aggressive style but a lack of \"intellectual humility\" — the failure to respect different ways of interacting. He concludes that the worst offenders are often those who preach positivity and zero tolerance for difficult people.",
+      "tags": [
+        "design",
+        "technology"
+      ],
+      "source": "mac",
+      "partial": false
+    },
     {
       "id": "rl-20261208172731-f26371",
       "date": "2026-12-08T17:27:31.823Z",
@@ -5875,7 +5890,7 @@
     "by_tag": [
       {
         "tag": "technology",
-        "count": 165
+        "count": 166
       },
       {
         "tag": "investing",
@@ -5915,7 +5930,7 @@
       },
       {
         "tag": "design",
-        "count": 25
+        "count": 26
       },
       {
         "tag": "sustainability",
@@ -6069,6 +6084,10 @@
       },
       {
         "publication": "Asterisk Magazine",
+        "count": 1
+      },
+      {
+        "publication": "Back of Mind (Substack)",
         "count": 1
       },
       {
@@ -6407,7 +6426,7 @@
       },
       {
         "month": "2026-12",
-        "count": 5
+        "count": 6
       }
     ]
   }
