@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-10T17:00:00.828Z",
-  "count": 368,
+  "generated_at": "2026-12-11T23:00:00.905Z",
+  "count": 369,
   "entries": [
+    {
+      "id": "rl-20261211222647-411cb4",
+      "date": "2026-12-11T22:26:47.519Z",
+      "publication": "Bloomberg",
+      "title": "How Expropriation Is Creating a New Age of State Capitalism",
+      "author": null,
+      "url": "https://podcasts.apple.com/us/podcast/how-expropriation-is-creating-a-new-age-of-state-capitalism/id1056200096?i=1000806930806",
+      "summary": "This Bloomberg Odd Lots podcast episode explores how governments are increasingly using expropriation and confiscation as tools of statecraft, using the Dutch seizure of Chinese-owned semiconductor company Nexperia as a central example. Historian Nicholas Mulder discusses his book 'The Age of Confiscation,' arguing that expropriation has long been integral to state-building and economic development. The conversation covers how geopolitical rivalries are accelerating this trend and why the reallocation of capital through expropriation is not inherently negative.",
+      "tags": [
+        "investing",
+        "technology",
+        "security"
+      ],
+      "source": "shared",
+      "partial": false
+    },
     {
       "id": "rl-20261210165539-eb5120",
       "date": "2026-12-10T16:55:39.471Z",
@@ -5890,11 +5906,11 @@
     "by_tag": [
       {
         "tag": "technology",
-        "count": 166
+        "count": 167
       },
       {
         "tag": "investing",
-        "count": 139
+        "count": 140
       },
       {
         "tag": "ai agents",
@@ -5926,7 +5942,7 @@
       },
       {
         "tag": "security",
-        "count": 31
+        "count": 32
       },
       {
         "tag": "design",
@@ -5976,7 +5992,7 @@
       },
       {
         "publication": "Bloomberg",
-        "count": 18
+        "count": 19
       },
       {
         "publication": "The Information",
@@ -6426,7 +6442,7 @@
       },
       {
         "month": "2026-12",
-        "count": 6
+        "count": 7
       }
     ]
   }
