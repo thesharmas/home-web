@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-14T17:00:00.806Z",
+  "generated_at": "2026-12-14T19:00:00.959Z",
   "count": 370,
   "entries": [
     {
       "id": "rl-20261214164409-177385",
       "date": "2026-12-14T16:44:09.934Z",
-      "publication": null,
-      "title": "Just a moment...",
-      "author": null,
+      "publication": "Financial Times",
+      "title": "The secretive founder of Temu plans share sale: why now?",
+      "author": "Bryce Elder",
       "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f",
-      "summary": null,
+      "summary": "Colin Huang, the reclusive founder of PDD (owner of Temu and Pinduoduo), has filed to sell 950,000 PDD ADS shares worth ~$87mn — his first stock sale since the company's 2018 Nasdaq listing. The timing is notable given PDD trades at historically low valuations, a ninefold rise in capex, and China's new enforcement of a 20% tax on overseas trust gains that may implicate Huang's BVI-registered investment vehicles. The sale is seen as a potential negative signal for investor confidence in PDD.",
       "tags": [],
       "source": "mac",
-      "partial": true
+      "partial": false
     },
     {
       "id": "rl-20261211222647-411cb4",
@@ -5992,7 +5992,7 @@
       },
       {
         "publication": "Financial Times",
-        "count": 57
+        "count": 58
       },
       {
         "publication": "The Economist",
@@ -6000,7 +6000,7 @@
       },
       {
         "publication": "Unknown",
-        "count": 26
+        "count": 25
       },
       {
         "publication": "Bloomberg",
