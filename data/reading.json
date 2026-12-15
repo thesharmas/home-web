@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-14T19:00:00.959Z",
-  "count": 370,
+  "generated_at": "2026-12-15T18:00:00.901Z",
+  "count": 371,
   "entries": [
+    {
+      "id": "rl-20261215173814-83e6d7",
+      "date": "2026-12-15T17:38:14.403Z",
+      "publication": null,
+      "title": "Just a moment...",
+      "author": null,
+      "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
+      "summary": null,
+      "tags": [],
+      "source": "mac",
+      "partial": true
+    },
     {
       "id": "rl-20261214164409-177385",
       "date": "2026-12-14T16:44:09.934Z",
@@ -6000,7 +6012,7 @@
       },
       {
         "publication": "Unknown",
-        "count": 25
+        "count": 26
       },
       {
         "publication": "Bloomberg",
@@ -6454,7 +6466,7 @@
       },
       {
         "month": "2026-12",
-        "count": 8
+        "count": 9
       }
     ]
   }
