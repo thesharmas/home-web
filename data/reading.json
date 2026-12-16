@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-15T18:00:00.901Z",
+  "generated_at": "2026-12-16T14:00:00.909Z",
   "count": 371,
   "entries": [
     {
       "id": "rl-20261215173814-83e6d7",
       "date": "2026-12-15T17:38:14.403Z",
-      "publication": null,
-      "title": "Just a moment...",
-      "author": null,
+      "publication": "Financial Times",
+      "title": "Punting on a Santa rally?",
+      "author": "Toby Nangle",
       "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
-      "summary": null,
+      "summary": "The FT's Alphaville column examines the BofA global fund manager survey, which shows cash levels at historic lows and equity overweights near one standard deviation above historical norms, suggesting extreme bullishness despite a 10% S&P 500 decline from recent highs. Fund managers appear to be betting on falling inflation and a near-term Fed rate peak, while simultaneously acknowledging weak growth expectations. The piece questions whether this positioning reflects rational conviction or simply a punt on a seasonal Santa Claus rally.",
       "tags": [],
       "source": "mac",
-      "partial": true
+      "partial": false
     },
     {
       "id": "rl-20261214164409-177385",
@@ -6004,7 +6004,7 @@
       },
       {
         "publication": "Financial Times",
-        "count": 58
+        "count": 59
       },
       {
         "publication": "The Economist",
@@ -6012,7 +6012,7 @@
       },
       {
         "publication": "Unknown",
-        "count": 26
+        "count": 25
       },
       {
         "publication": "Bloomberg",
