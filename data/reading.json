@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T17:00:00.664Z",
+  "generated_at": "2026-12-16T19:00:00.694Z",
   "count": 372,
   "entries": [
     {
       "id": "rl-20261216164206-06b856",
       "date": "2026-12-16T16:42:06.710Z",
-      "publication": null,
-      "title": "Just a moment...",
-      "author": null,
+      "publication": "FT (Financial Times / Alphaville)",
+      "title": "Re-examining Nvidia's history-smashing Jexit dip",
+      "author": "Toby Nangle",
       "url": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e",
-      "summary": null,
+      "summary": "The piece revisits Nvidia's dramatic intraday stock drop following CEO Jensen Huang's surprise resignation ('Jexit'), which briefly looked like a classic dip-buying opportunity after shares rebounded 11% the same day. A month later, with SEC and congressional investigations, missed filing deadlines, subpoenas, and export-control issues piling up, the stock has fallen further, making Jexit one of the worst-performing CEO-exit dips in the analysis. The author concludes that panic-selling on unexpected CEO departures has historically been the better-performing heuristic.",
       "tags": [],
       "source": "mac",
-      "partial": true
+      "partial": false
     },
     {
       "id": "rl-20261215173814-83e6d7",
@@ -6024,7 +6024,7 @@
       },
       {
         "publication": "Unknown",
-        "count": 26
+        "count": 25
       },
       {
         "publication": "Bloomberg",
@@ -6180,6 +6180,10 @@
       },
       {
         "publication": "FT (Alphaville)",
+        "count": 1
+      },
+      {
+        "publication": "FT (Financial Times / Alphaville)",
         "count": 1
       },
       {
