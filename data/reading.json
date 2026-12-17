@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-17T20:00:00.962Z",
-  "count": 373,
+  "generated_at": "2026-12-17T21:00:00.895Z",
+  "count": 374,
   "entries": [
+    {
+      "id": "rl-20261217203338-ee3527",
+      "date": "2026-12-17T20:33:38.259Z",
+      "publication": "Bloomberg",
+      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "author": null,
+      "url": "https://podcasts.apple.com/us/podcast/what-a-major-compute-buyer-is-seeing-in-the-market-right-now/id1056200096?i=1000808004200",
+      "summary": "This episode of Bloomberg's Odd Lots podcast features Erik Bernhardsson, co-founder and CEO of Modal, a startup that provides cloud infrastructure for AI compute by securing GPU capacity from neoclouds and reselling it. The conversation covers Modal's diverse customer base (from biotech to meteorology), the dynamics of the GPU rental market, and comparisons to freight brokerage. Topics also include demand trends for open-source models and whether chip prices are declining.",
+      "tags": [
+        "ai agents",
+        "cloud",
+        "capital expenditure",
+        "technology"
+      ],
+      "source": "shared",
+      "partial": false
+    },
     {
       "id": "rl-20261217171351-a27b2d",
       "date": "2026-12-17T17:13:51.209Z",
@@ -5954,7 +5971,7 @@
     "by_tag": [
       {
         "tag": "technology",
-        "count": 167
+        "count": 168
       },
       {
         "tag": "investing",
@@ -5962,7 +5979,7 @@
       },
       {
         "tag": "ai agents",
-        "count": 101
+        "count": 102
       },
       {
         "tag": "fintech",
@@ -5978,11 +5995,11 @@
       },
       {
         "tag": "capital expenditure",
-        "count": 40
+        "count": 41
       },
       {
         "tag": "cloud",
-        "count": 38
+        "count": 39
       },
       {
         "tag": "asset management",
@@ -6040,7 +6057,7 @@
       },
       {
         "publication": "Bloomberg",
-        "count": 19
+        "count": 20
       },
       {
         "publication": "The Information",
@@ -6494,7 +6511,7 @@
       },
       {
         "month": "2026-12",
-        "count": 11
+        "count": 12
       }
     ]
   }
