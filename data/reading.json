@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T18:00:01.075Z",
+  "generated_at": "2026-12-17T20:00:00.962Z",
   "count": 373,
   "entries": [
     {
       "id": "rl-20261217171351-a27b2d",
       "date": "2026-12-17T17:13:51.209Z",
-      "publication": null,
+      "publication": "Financial Times",
       "title": "Just a moment...",
-      "author": null,
+      "author": "Toby Nangle",
       "url": "https://www.ft.com/content/b8f7bc77-c2f0-425c-aec0-b6eee2deb73a",
-      "summary": null,
+      "summary": "FT Alphaville columnist Toby Nangle reflects on a disappointing end to what had promised to be a strong year for capital markets, with the Nasdaq in the red and the S&P 500 barely flat. Bond markets also delivered broadly flat or negative returns, with cash proving the best-performing asset. The piece notes unusually low diversification benefits across asset classes, leaving buy-and-hold investors questioning whether the volatility was worthwhile.",
       "tags": [],
       "source": "mac",
       "partial": true
@@ -6028,7 +6028,7 @@
       },
       {
         "publication": "Financial Times",
-        "count": 59
+        "count": 60
       },
       {
         "publication": "The Economist",
@@ -6036,7 +6036,7 @@
       },
       {
         "publication": "Unknown",
-        "count": 26
+        "count": 25
       },
       {
         "publication": "Bloomberg",
