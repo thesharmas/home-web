@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-17T21:00:00.895Z",
-  "count": 374,
+  "generated_at": "2026-12-19T21:00:00.538Z",
+  "count": 375,
   "entries": [
+    {
+      "id": "rl-20261219204654-717886",
+      "date": "2026-12-19T20:46:54.229Z",
+      "publication": "Apple Podcasts / New Bazaar",
+      "title": "AI and Jobs: Which Econ Model Will Get It Right?",
+      "author": "Cardiff Garcia, Nathan Goldschlag",
+      "url": "https://podcasts.apple.com/us/podcast/ai-and-jobs-which-econ-model-will-get-it-right/id1580156414?i=1000808263417",
+      "summary": "EIG Research Director Nathan Goldschlag joins host Cardiff Garcia to survey the leading economic models for understanding AI's impact on the labor market. They discuss which jobs may be most resilient to automation, how automating tasks at different skill levels affects workers differently, and why human judgment and touch could become more valuable in an AI-abundant world. This is part one of a two-episode series.",
+      "tags": [
+        "ai agents",
+        "technology",
+        "investing"
+      ],
+      "source": "shared",
+      "partial": false
+    },
     {
       "id": "rl-20261217203338-ee3527",
       "date": "2026-12-17T20:33:38.259Z",
@@ -5971,15 +5987,15 @@
     "by_tag": [
       {
         "tag": "technology",
-        "count": 168
+        "count": 169
       },
       {
         "tag": "investing",
-        "count": 140
+        "count": 141
       },
       {
         "tag": "ai agents",
-        "count": 102
+        "count": 103
       },
       {
         "tag": "fintech",
@@ -6149,6 +6165,10 @@
       },
       {
         "publication": "Anthropic",
+        "count": 1
+      },
+      {
+        "publication": "Apple Podcasts / New Bazaar",
         "count": 1
       },
       {
@@ -6511,7 +6531,7 @@
       },
       {
         "month": "2026-12",
-        "count": 12
+        "count": 13
       }
     ]
   }
