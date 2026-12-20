@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-19T21:00:00.538Z",
-  "count": 375,
+  "generated_at": "2026-12-20T17:00:00.750Z",
+  "count": 376,
   "entries": [
+    {
+      "id": "rl-20261220163926-2cba94",
+      "date": "2026-12-20T16:39:26.329Z",
+      "publication": "X (formerly Twitter)",
+      "title": "X",
+      "author": "Jesse Livermore (@Jesse_Livermore)",
+      "url": "https://x.com/Jesse_Livermore/status/2134439679415967793",
+      "summary": "[1/2] Others have already tweeted about it, but I just finished the new biography of David Rhoiney (Twitter's own @FiSurgi) and wanted to add to the praise. I don't usually make it through biographies, but this book was PHENOMENAL.\n\nIt tells his life story, from growing up in pov",
+      "tags": [
+        "tweet"
+      ],
+      "source": "shared",
+      "partial": false
+    },
     {
       "id": "rl-20261219204654-717886",
       "date": "2026-12-19T20:46:54.229Z",
@@ -6003,7 +6017,7 @@
       },
       {
         "tag": "tweet",
-        "count": 71
+        "count": 72
       },
       {
         "tag": "science",
@@ -6057,7 +6071,7 @@
     "by_publication": [
       {
         "publication": "X (formerly Twitter)",
-        "count": 66
+        "count": 67
       },
       {
         "publication": "Financial Times",
@@ -6531,7 +6545,7 @@
       },
       {
         "month": "2026-12",
-        "count": 13
+        "count": 14
       }
     ]
   }
