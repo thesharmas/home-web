@@ -7467,7 +7467,254 @@
     }
    ],
    "generated_at": "2026-12-13T16:01:16Z"
+  },
+  {
+   "week_start": "2026-12-13",
+   "week_end": "2026-12-20",
+   "title": "Week ending Dec 20, 2026",
+   "overview": "Your reading this week split almost evenly between market-structure skepticism and AI-economics groundwork, and the two threads kept bumping into each other. Four Financial Times pieces — on PDD founder Colin Huang's first-ever share sale, the BofA fund manager survey's record-low cash levels, Nvidia's post-\"Jexit\" stock collapse, and a flat-to-negative year for both stocks and bonds — painted a picture of a market that talked itself into near-maximum bullishness right as the actual return data (and a few insider actions) quietly disagreed. The Nvidia piece in particular reframed a familiar instinct: buying the dip after a shock CEO exit, which has historically been the worse bet than just panic-selling.\n\nThe other half of the week went toward the mechanics and economics of the AI buildout itself. The Bloomberg Odd Lots conversation with Modal's Erik Bernhardsson treated GPU capacity like a freight-brokerage commodity — buying wholesale compute from neoclouds and reselling it to a surprisingly diverse customer base — which is a useful antidote to thinking of AI infrastructure as a monolithic, ever-scarcer resource. The New Bazaar episode on AI and labor economics then zoomed out to ask which jobs actually survive automation, landing on the idea that task-level skill decomposition, not job titles, is the right unit of analysis, and that human judgment may become scarcer and more valuable precisely because AI is abundant.\n\nTaken together, the week's throughline is a case for skepticism toward tidy narratives on both sides: the market narrative that record capex and fund-manager optimism are unambiguously bullish, and the AI narrative that automation will flatten labor value uniformly. Both the PDD insider sale and the Nvidia investigation drip-feed cracked the capex-forever story a little further, while the Modal and New Bazaar episodes suggested the AI story is more textured — compute pricing can soften, and some human skills get more valuable, not less.",
+   "themes": [
+    {
+     "name": "A bullish market quietly disagreeing with itself",
+     "description": "Record-low fund-manager cash and near-max equity overweight collided with a year that actually finished flat-to-down, with almost no diversification benefit between stocks and bonds.",
+     "items": [
+      {
+       "title": "Punting on a Santa rally?",
+       "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf"
+      },
+      {
+       "title": "Just a moment...",
+       "url": "https://www.ft.com/content/b8f7bc77-c2f0-425c-aec0-b6eee2deb73a"
+      }
+     ]
+    },
+    {
+     "name": "Insider signals vs. headline narratives",
+     "description": "Colin Huang's first PDD share sale since 2018, timed against a new Chinese tax crackdown on overseas trusts, is a more interesting data point than the modest dollar figure suggests.",
+     "items": [
+      {
+       "title": "The secretive founder of Temu plans share sale: why now?",
+       "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f"
+      }
+     ]
+    },
+    {
+     "name": "The Nvidia 'Jexit' dip, re-examined",
+     "description": "What looked like a classic buyable overreaction to Jensen Huang's surprise resignation instead compounded into one of the worst CEO-exit dips on record once investigations and export-control issues piled up.",
+     "items": [
+      {
+       "title": "Re-examining Nvidia's history-smashing Jexit dip",
+       "url": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e"
+      }
+     ]
+    },
+    {
+     "name": "Compute as a tradeable commodity, not a monolith",
+     "description": "Modal's brokerage model for GPU capacity, buying from neoclouds and reselling across wildly different customer verticals, is a freight-brokerage-style lens on an infrastructure market usually described as a single undifferentiated shortage.",
+     "items": [
+      {
+       "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+       "url": "https://podcasts.apple.com/us/podcast/what-a-major-compute-buyer-is-seeing-in-the-market-right-now/id1056200096?i=1000808004200"
+      }
+     ]
+    },
+    {
+     "name": "Rethinking automation's labor math",
+     "description": "The right unit of analysis for AI's labor impact is tasks within a job, not the job title itself, and human judgment may get scarcer and more valuable as AI absorbs more routine work.",
+     "items": [
+      {
+       "title": "AI and Jobs: Which Econ Model Will Get It Right?",
+       "url": "https://podcasts.apple.com/us/podcast/ai-and-jobs-which-econ-model-will-get-it-right/id1580156414?i=1000808263417"
+      }
+     ]
+    }
+   ],
+   "lessons_learned": [
+    {
+     "lesson": "Historically, panic-selling on a surprise CEO exit has outperformed buying the dip — the Nvidia 'Jexit' episode is another data point for that pattern, not an exception to it.",
+     "sources": [
+      {
+       "title": "Re-examining Nvidia's history-smashing Jexit dip",
+       "url": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e"
+      }
+     ]
+    },
+    {
+     "lesson": "Record-low fund-manager cash plus near-max equity overweight is a crowding signal, not a conviction signal — treat it as a contrarian warning rather than confirmation to add risk.",
+     "sources": [
+      {
+       "title": "Punting on a Santa rally?",
+       "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf"
+      }
+     ]
+    },
+    {
+     "lesson": "This year's near-zero diversification benefit between stocks and bonds is a reminder that a 60/40-style hedge can fail exactly when volatility is highest, not just in theory.",
+     "sources": [
+      {
+       "title": "Just a moment...",
+       "url": "https://www.ft.com/content/b8f7bc77-c2f0-425c-aec0-b6eee2deb73a"
+      }
+     ]
+    },
+    {
+     "lesson": "A founder's first-ever stock sale, timed against a regulatory change (here, China's enforcement of a 20% tax on overseas trust gains), deserves more scrutiny than its headline dollar size implies.",
+     "sources": [
+      {
+       "title": "The secretive founder of Temu plans share sale: why now?",
+       "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f"
+      }
+     ]
+    },
+    {
+     "lesson": "GPU/compute capacity is starting to behave like a brokered commodity market (neoclouds to resellers to end customers) rather than a fixed, ever-scarce resource — expect pricing cycles, not just one-way scarcity.",
+     "sources": [
+      {
+       "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+       "url": "https://podcasts.apple.com/us/podcast/what-a-major-compute-buyer-is-seeing-in-the-market-right-now/id1056200096?i=1000808004200"
+      }
+     ]
+    },
+    {
+     "lesson": "Predicting which jobs survive automation requires decomposing jobs into individual tasks and skill levels — occupational titles are too coarse a unit to forecast AI's labor impact.",
+     "sources": [
+      {
+       "title": "AI and Jobs: Which Econ Model Will Get It Right?",
+       "url": "https://podcasts.apple.com/us/podcast/ai-and-jobs-which-econ-model-will-get-it-right/id1580156414?i=1000808263417"
+      }
+     ]
+    },
+    {
+     "lesson": "The capex-forever narrative underpinning both AI infrastructure spend and market optimism is showing small cracks simultaneously — an insider sale here, an investigation-driven dip there — worth tracking as a pattern, not isolated events.",
+     "sources": [
+      {
+       "title": "The secretive founder of Temu plans share sale: why now?",
+       "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f"
+      },
+      {
+       "title": "Re-examining Nvidia's history-smashing Jexit dip",
+       "url": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e"
+      }
+     ]
+    }
+   ],
+   "contrarian_insights": [
+    {
+     "insight": "The conventional 'buy the fear' playbook for shock CEO exits is empirically backwards — the data says panic-selling on these events has historically been the better-performing move, not the dip-buy.",
+     "source": {
+      "title": "Re-examining Nvidia's history-smashing Jexit dip",
+      "url": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e"
+     }
+    },
+    {
+     "insight": "Institutional cash near record lows and max equity overweight is usually read as a bullish 'smart money is confident' signal, but it's better read as crowding that precedes disappointment, especially alongside weak growth expectations.",
+     "source": {
+      "title": "Punting on a Santa rally?",
+      "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf"
+     }
+    },
+    {
+     "insight": "Chip/GPU prices aren't on an uninterrupted march upward as the AI-infrastructure-shortage narrative implies — segments of the compute market are already seeing price softness, undercutting the 'scarcity forever' assumption behind most AI capex bets.",
+     "source": {
+      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "url": "https://podcasts.apple.com/us/podcast/what-a-major-compute-buyer-is-seeing-in-the-market-right-now/id1056200096?i=1000808004200"
+     }
+    },
+    {
+     "insight": "The doomer framing that AI will uniformly devalue human labor gets it backwards for parts of the skill spectrum — human judgment and 'touch' could become more valuable, not less, precisely because AI makes routine output abundant.",
+     "source": {
+      "title": "AI and Jobs: Which Econ Model Will Get It Right?",
+      "url": "https://podcasts.apple.com/us/podcast/ai-and-jobs-which-econ-model-will-get-it-right/id1580156414?i=1000808263417"
+     }
+    },
+    {
+     "insight": "The market's muted reaction to Colin Huang's $87mn share sale treats it as routine diversification, but a founder's literal first sale since a 2018 IPO, timed against a new overseas-trust tax crackdown, is a stronger signal than the size of the trade suggests.",
+     "source": {
+      "title": "The secretive founder of Temu plans share sale: why now?",
+      "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f"
+     }
+    }
+   ],
+   "book_progress": null,
+   "stats": {
+    "item_count": 6,
+    "top_publications": [
+     {
+      "name": "Financial Times",
+      "count": 4
+     },
+     {
+      "name": "Bloomberg",
+      "count": 1
+     },
+     {
+      "name": "Apple Podcasts / New Bazaar",
+      "count": 1
+     }
+    ],
+    "top_tags": [
+     {
+      "name": "ai agents",
+      "count": 2
+     },
+     {
+      "name": "technology",
+      "count": 2
+     },
+     {
+      "name": "cloud",
+      "count": 1
+     },
+     {
+      "name": "capital expenditure",
+      "count": 1
+     },
+     {
+      "name": "investing",
+      "count": 1
+     }
+    ]
+   },
+   "sources": [
+    {
+     "title": "The secretive founder of Temu plans share sale: why now?",
+     "publication": "Financial Times",
+     "date": "2026-12-14",
+     "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f"
+    },
+    {
+     "title": "Punting on a Santa rally?",
+     "publication": "Financial Times",
+     "date": "2026-12-15",
+     "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf"
+    },
+    {
+     "title": "Re-examining Nvidia's history-smashing Jexit dip",
+     "publication": "FT (Financial Times / Alphaville)",
+     "date": "2026-12-16",
+     "url": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e"
+    },
+    {
+     "title": "Just a moment...",
+     "publication": "Financial Times",
+     "date": "2026-12-17",
+     "url": "https://www.ft.com/content/b8f7bc77-c2f0-425c-aec0-b6eee2deb73a"
+    },
+    {
+     "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+     "publication": "Bloomberg",
+     "date": "2026-12-17",
+     "url": "https://podcasts.apple.com/us/podcast/what-a-major-compute-buyer-is-seeing-in-the-market-right-now/id1056200096?i=1000808004200"
+    },
+    {
+     "title": "AI and Jobs: Which Econ Model Will Get It Right?",
+     "publication": "Apple Podcasts / New Bazaar",
+     "date": "2026-12-19",
+     "url": "https://podcasts.apple.com/us/podcast/ai-and-jobs-which-econ-model-will-get-it-right/id1580156414?i=1000808263417"
+    }
+   ],
+   "generated_at": "2026-12-20T16:01:30Z"
   }
  ],
- "updated_at": "2026-12-13T16:01:16Z"
+ "updated_at": "2026-12-20T16:01:30Z"
 }
