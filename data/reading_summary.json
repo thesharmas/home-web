@@ -7714,7 +7714,142 @@
     }
    ],
    "generated_at": "2026-12-20T16:01:30Z"
+  },
+  {
+   "week_start": "2026-12-20",
+   "week_end": "2026-12-27",
+   "title": "Week ending Dec 27, 2026",
+   "overview": "Your reading this week was thin by volume — a single item surfaced in the log — but it carried unusual density. That item was a tweet thread from pseudonymous finance writer Jesse Livermore (of Philosophical Economics, an advisor to Jimmy Soni's O'Shaughnessy Ventures) enthusiastically recommending a new biography, \"No One's Coming to Save You: The Escape of David Rhoiney,\" about Dr. David Rhoiney, the robotic/vascular surgeon known online as @FiSurgi for his personal-finance commentary.\n\nWhat makes the signal interesting isn't the biography's plot on its own — it's the endorsement mechanism. Livermore is a famously rigorous, data-driven essayist who explicitly said he doesn't usually finish biographies; breaking that pattern to call this one \"PHENOMENAL\" is a stronger signal than an enthusiast praising something in their wheelhouse. The book itself traces an unusually specific path: childhood homelessness across Compton, Oakland, and Long Beach, a mother with severe mental illness, basketball as an exit ramp into Division I athletics, enlistment in the Navy at 17, the Naval Academy, a cryptology/information-warfare career, a pivot to osteopathic medicine, and eventual arrival as a surgeon and finance-advocacy influencer.\n\nWith only one item in the log, there isn't a web of connected threads this week — but the single item is worth sitting with, both for what it says about structural poverty-exit paths and for what the recommendation itself says about how trust and attention move inside a small, networked group of writers.",
+   "themes": [
+    {
+     "name": "Structural ladders out of poverty",
+     "description": "Rhoiney's trajectory runs through a narrow set of demanding, credentialing institutions — Division I athletics, the Navy, the Naval Academy, osteopathic medical school — that function as rare, high-friction exit ramps from poverty rather than open, scalable paths. The story is less about individual willpower in the abstract and more about which specific institutional doors existed for him to walk through.",
+     "items": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    },
+    {
+     "name": "Signal in endorsement behavior",
+     "description": "A recommendation from someone who explicitly avoids a genre and breaks pattern for a specific instance carries more informational weight than a genre enthusiast's praise. Livermore's self-described biography fatigue, and his choice to publicly override it here, is itself a data point worth more than the superlative he used.",
+     "items": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    },
+    {
+     "name": "Hardship narratives as a finance-influencer currency",
+     "description": "@FiSurgi's platform, like several in the finance-commentary space, is built on a credibility stack where lived resilience is monetized into audience trust for financial advice. The biography formalizes that stack into a publishable origin story, which is worth separating from the actual quality of any financial guidance built on top of it.",
+     "items": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    }
+   ],
+   "lessons_learned": [
+    {
+     "lesson": "Extreme poverty-to-elite-credential stories, like Rhoiney's, tend to route through a small number of specific institutional ladders (military service academies, Division I sports, medical licensure) rather than general-purpose grit — worth asking \"which door, specifically, did they walk through\" when evaluating any up-mobility narrative.",
+     "sources": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    },
+    {
+     "lesson": "Weight a recommendation by the recommender's stated base rate for the category, not just their enthusiasm: Livermore saying he \"doesn't usually make it through biographies\" and finishing this one is a stronger filter than a biography-lover calling something great.",
+     "sources": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    },
+    {
+     "lesson": "Careers that look like unrelated domain-hopping (naval cryptology → surgery → finance commentary) often share a common underlying thread — tolerance for long, credentialed training pipelines — rather than evidence of generalized genius; that's a useful lens for other \"polymath\" biographies.",
+     "sources": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    },
+    {
+     "lesson": "Check publisher provenance before treating a biography's buzz as organic: this book comes from Infinite Books, an imprint of Jimmy Soni's O'Shaughnessy Ventures, the same network Livermore advises for — a reminder that endorsement networks and publishing networks can overlap tightly.",
+     "sources": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    },
+    {
+     "lesson": "Viral hardship-to-success narratives get amplified because they're emotionally compelling, which is a separate axis from whether the book's actual content (financial advice, surgical career detail) is analytically rigorous — don't let narrative force substitute for evaluating the substance directly.",
+     "sources": [
+      {
+       "title": "X",
+       "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+      }
+     ]
+    }
+   ],
+   "contrarian_insights": [
+    {
+     "insight": "The popular read on this story is individual grit overcoming poverty; the sharper read is that a specific bureaucratic institution — the U.S. Navy and Naval Academy — did the structural heavy lifting as a poverty-exit mechanism, which is a less inspiring but more replicable lesson than \"grit.\"",
+     "source": {
+      "title": "X",
+      "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+     }
+    },
+    {
+     "insight": "Finance-commentary culture generally prides itself on distrusting narrative and sticking to numbers, yet one of its most quant-minded voices broke that norm for a compelling personal-origin story — suggesting even rigorous analysts are not immune to narrative persuasion, which argues for discounting investment or advice theses that lean heavily on origin-story credibility.",
+     "source": {
+      "title": "X",
+      "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+     }
+    },
+    {
+     "insight": "What reads as spontaneous, organic praise (\"others have already tweeted about it\") may instead reflect a small, networked publishing ecosystem (O'Shaughnessy Ventures' Infinite Books, with Livermore as an advisor to the same firm) cross-promoting its own release — the appearance of consensus can be manufactured by overlapping affiliations rather than independent discovery.",
+     "source": {
+      "title": "X",
+      "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+     }
+    },
+    {
+     "insight": "A recommender's claimed rarity of engagement with a genre (\"I don't usually make it through biographies\") is typically taken as proof of exceptional quality; it could just as easily reflect a personal or professional relationship to the subject network rather than disinterested critical judgment — rarity of praise isn't proof of its objectivity.",
+     "source": {
+      "title": "X",
+      "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+     }
+    }
+   ],
+   "book_progress": null,
+   "stats": {
+    "item_count": 1,
+    "top_publications": [
+     {
+      "name": "Twitter/X",
+      "count": 1
+     }
+    ],
+    "top_tags": []
+   },
+   "sources": [
+    {
+     "title": "X",
+     "publication": "X (formerly Twitter)",
+     "date": "2026-12-20",
+     "url": "https://x.com/Jesse_Livermore/status/2134439679415967793"
+    }
+   ],
+   "generated_at": "2026-12-27T16:02:14Z"
   }
  ],
- "updated_at": "2026-12-20T16:01:30Z"
+ "updated_at": "2026-12-27T16:02:14Z"
 }
