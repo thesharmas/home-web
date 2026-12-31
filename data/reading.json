@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-20T17:00:00.750Z",
-  "count": 376,
+  "generated_at": "2026-12-31T19:00:00.839Z",
+  "count": 377,
   "entries": [
+    {
+      "id": "rl-20261231180211-05b3aa",
+      "date": "2026-12-31T18:02:11.326Z",
+      "publication": "Bloomberg",
+      "title": "What Legendary Fed Watcher Lou Crandall Learned in Nearly 50 Years of Watching the Fed",
+      "author": null,
+      "url": "https://podcasts.apple.com/us/podcast/what-legendary-fed-watcher-lou-crandall-learned-in/id1056200096?i=1000810258267",
+      "summary": "Lou Crandall, chief economist at Wrightson ICAP and publisher of the influential Money Market Observer newsletter for nearly 50 years, sits down with Bloomberg's Odd Lots podcast for a retirement exit interview. He shares war stories from his time at the New York Fed in the 1980s, discusses how central banking evolved under Paul Volcker, and reflects on the scariest moments he witnessed in money markets over his long career. The episode covers how money market analysis has changed across the decades.",
+      "tags": [
+        "investing",
+        "fintech"
+      ],
+      "source": "shared",
+      "partial": false
+    },
     {
       "id": "rl-20261220163926-2cba94",
       "date": "2026-12-20T16:39:26.329Z",
@@ -6005,7 +6020,7 @@
       },
       {
         "tag": "investing",
-        "count": 141
+        "count": 142
       },
       {
         "tag": "ai agents",
@@ -6013,7 +6028,7 @@
       },
       {
         "tag": "fintech",
-        "count": 82
+        "count": 83
       },
       {
         "tag": "tweet",
@@ -6087,7 +6102,7 @@
       },
       {
         "publication": "Bloomberg",
-        "count": 20
+        "count": 21
       },
       {
         "publication": "The Information",
@@ -6545,7 +6560,7 @@
       },
       {
         "month": "2026-12",
-        "count": 14
+        "count": 15
       }
     ]
   }
